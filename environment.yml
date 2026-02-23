@@ -1,0 +1,22 @@
+name: landsat_ee
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - geopandas
+  - rasterio
+  - scipy
+  - shapely
+  - matplotlib
+  - requests
+  - ipython
+  - earthengine-api
+  - xarray
+  - h5netcdf
+  - ffmpeg
+  - pip
+  - pip:
+    - pyxccd

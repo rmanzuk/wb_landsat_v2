@@ -1,0 +1,5 @@
+{
+"python.defaultInterpreterPath": "/Users/rmanzuk/.local/share/mamba/envs/landsat_ee/bin/python",
+"python-envs.defaultEnvManager": "ms-python.python:system",
+"python-envs.pythonProjects": []
+}

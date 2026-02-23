@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.DS_Store
+.ipynb_checkpoints/
+*.log
+*.backup
+
+# Virtual envs / local env files
+.env
+.venv
+.envrc
+
+# Earth Engine local caches (user-specific)
+.credentials/
+.ee/
+
+# VS Code settings (keep tracked if preferred)
+# .vscode/
